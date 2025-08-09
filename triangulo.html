@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Opción 3 · Triángulo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Opción 3 · Triángulo</h1>
+      <p>Use su plantilla CSS. Funciones en JavaScript.</p>
+    </header>
+    <div class="card">
+      
+<form onsubmit="return calcularTriangulo(event)">
+  <div class="form-row">
+    <label for="baseT">Base (b):</label>
+    <input id="baseT" type="number" step="any" min="0">
+  </div>
+  <div class="form-row">
+    <label for="alturaT">Altura (h):</label>
+    <input id="alturaT" type="number" step="any" min="0">
+  </div>
+  <button class="primary" type="submit">Calcular</button>
+</form>
+<div class="center" style="margin-top:12px">
+  <div class="figure"><img src="img/triangulo.svg" alt="Triángulo"></div>
+  <div id="salida-triangulo" class="result" style="min-width:260px"></div>
+</div>
+
+    </div>
+    <a class="back menu" href="index.html" style="text-decoration:none"><button>Volver al menú</button></a>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

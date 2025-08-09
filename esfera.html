@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Opción 4 · Esfera</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Opción 4 · Esfera</h1>
+      <p>Use su plantilla CSS. Funciones en JavaScript.</p>
+    </header>
+    <div class="card">
+      
+<form onsubmit="return calcularEsfera(event)">
+  <div class="form-row">
+    <label for="radio">Radio (r):</label>
+    <input id="radio" type="number" step="any" min="0">
+  </div>
+  <button class="primary" type="submit">Calcular</button>
+</form>
+<div class="center" style="margin-top:12px">
+  <div class="figure"><img src="img/esfera.svg" alt="Esfera"></div>
+  <div id="salida-esfera" class="result" style="min-width:260px"></div>
+</div>
+<p class="note">Usar π = 3.1416</p>
+
+    </div>
+    <a class="back menu" href="index.html" style="text-decoration:none"><button>Volver al menú</button></a>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
